@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>References</title>
+  <style>
+    :root {
+      --bg: #0b0c0e;
+      --card: #121418;
+      --text: #e6e8ea;
+      --muted: #a9b0b7;
+      --accent: #6aa8ff;
+      --border: #2a2f36;
+    }
+    html, body { margin:0; padding:0; background:var(--bg); color:var(--text); font: 16px/1.45 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif; }
+    header { padding: 24px 20px 8px; max-width: 960px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 22px; font-weight: 600; }
+    .sub { color: var(--muted); font-size: 13px; }
+    .controls { display:flex; gap:10px; flex-wrap:wrap; padding:12px 20px 20px; max-width:960px; margin:0 auto; }
+    .controls input[type="search"], .controls select {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      outline: none;
+      min-width: 180px;
+    }
+    .controls .grow { flex: 1 1 260px; min-width: 220px; }
+    .count { color: var(--muted); font-size: 13px; margin-left:auto; padding:10px 0; }
+    main { max-width: 960px; margin: 0 auto 48px; padding: 0 20px; }
+    ol#refs { list-style: none; padding: 0; margin: 0; }
+    li.ref { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
+    .csl-entry { margin: 0; }
+    details { margin-top: 8px; }
+    summary { cursor: pointer; color: var(--accent); user-select: none; }
+    pre { margin: 6px 0 0; padding: 10px; background: #0f1115; border-radius: 8px; overflow: auto; border:1px solid var(--border); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .row { display:flex; gap:10px; align-items:center; }
+    .spacer { flex:1; }
+    .badge { font-size: 12px; color: var(--muted); border:1px solid var(--border); padding:2px 8px; border-radius:999px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>References</h1>
+  </header>
+
+  <section class="controls">
+    <input id="q" class="grow" type="search" placeholder="Filter by author, title, venue, DOI, or year">
+    <select id="style">
+      <option value="ieee" selected>Style: IEEE</option>
+      <option value="apa">Style: APA</option>
+      <option value="vancouver">Style: Vancouver</option>
+      <option value="harvard1">Style: Harvard</option>
+      <option value="chicago-author-date">Style: Chicago</option>
+    </select>
+    <select id="sort">
+      <option value="year-desc" selected>Sort: Year ↓</option>
+      <option value="year-asc">Sort: Year ↑</option>
+      <option value="author">Sort: Author A→Z</option>
+      <option value="title">Sort: Title A→Z</option>
+    </select>
+    <div id="count" class="count">0 items</div>
+  </section>
+
+  <main>
+    <ol id="refs"></ol>
+  </main>
+
+  <script id="bibtex-data" type="text/plain">
+@article{Chaudhary2022a,
+   abstract = {Here we contrast the molecular dynamics of epoxy nanocomposites filled with three different types of silica-based nanoparticles with different architectures, namely solid core, core–shell and hollow and with varying degree of crystallinity. The samples are characterised by Fourier transform infrared spectroscopy, differential scanning calorimetry, broadband dielectric spectroscopy and dynamic mechanical analysis (DMA). Widely known relaxations such as α, β, γ, normal mode and interfacial polarisation are observed and discussed. An additional relaxation named omega (ω) is also observed, whose dielectric strength is inversely correlated to the crystallinity of the nanoparticles. We suggest that this may be attributed to the polarizing interaction of the hydroxyl groups of silanols with the hydroxy ether groups of the polymer chain. The ω is absent in DMA confirming it as a polarisation phenomenon. At lower concentration of silanols, the ω largely overlaps with β, effectively becoming an integral part of it. Finally, two interfacial polarisation relaxations are observed in the case of core–shell structures, originating from the core–shell and shell–polymer interface but, due to the similar real permittivity values of the core, shell and the polymer, their dielectric strength is weak.},
+   author = {Sunny Chaudhary and Orestis Vryonis and Alun Vaughan and Thomas Andritsch},
+   doi = {10.1007/S10853-022-07938-7/FIGURES/13},
+   issn = {15734803},
+   issue = {45},
+   journal = {Journal of Materials Science},
+   keywords = {Characterization and Evaluation of Materials,Classical Mechanics,Crystallography and Scattering Methods,Materials Science,Polymer Sciences,Solid Mechanics,general},
+   month = {12},
+   pages = {21020-21038},
+   publisher = {Springer},
+   title = {Molecular dynamics of epoxy nanocomposites filled with core–shell and hollow nanosilica architectures},
+   volume = {57},
+   year = {2022}
+}
+@article{Chaudhary2019,
+   abstract = {The dielectric properties of epoxy-based nanocomposites containing core-shell nanoparticles in this case TiO/SiO and AlO3/SiO are investigated to examine the effect of the interphase layer. Core-shell nanoparticle were synthesised and epoxy nanocomposites were prepared for characterisation by dielectric spectroscopy (0.1 Hz - 1 MHz) and the glass transition temperature measured. The results were analysed demonstrating dielectric properties which appear counter to some generally assumed hypotheses. For example: Unlike non-core-shell nanoparticles in case of Al2O3/SiO2 core-shell nanoparticles for 1 wt. % a significant drop in the real permittivity is reported. This is attributed to the hypothesised changes in the particle interphase layer. It is also reported that as the filler concentration increased the glass transition temperature reduces. As the glass transition temperature is mainly dependent on the polymer matrix it is postulated that this could be a result of interference of the core-shell nanoparticle with the mobility dynamics and changes in the free volume. The effect of interactions between the core and shell of the nanoparticle and changes in the concentration of localised energy states are also discussed in the paper.},
+   author = {Sunny Chaudhary and Thomas Andritsch and Alun S. Vaughan},
+   doi = {10.1109/CEIDP47102.2019.9009643},
+   isbn = {9781728131214},
+   issn = {00849162},
+   journal = {Annual Report - Conference on Electrical Insulation and Dielectric Phenomena, CEIDP},
+   keywords = {core-shell nanoparticle,epoxy nanocomposite,glass transition,particle interphase,permittivity},
+   month = {10},
+   pages = {729-732},
+   publisher = {Institute of Electrical and Electronics Engineers Inc.},
+   title = {Effect of core-shell particles on the dielectric properties of epoxy nanocomposites},
+   volume = {2019-Octob},
+   year = {2019}
+}
+@article{alsoud2024,
+   abstract = {This work studies the direct current breakdown characteristics of unfilled epoxy and epoxy nonconductive nanocomposites (SiO2,MgO and Al2O3). It also examines the variation of electrical properties in epoxy nanocomposites. The novel aspect of this study is that the samples of Epoxy nanocomposite were exposed to high voltages of up to six kilo volts for three hours using field electron microscopy under high vacuum conditions (10−5 mbar). The current emitted from these samples was measured at three different intervals of time. In addition, the influence of high voltage on the permittivity, loss factor (tan(δ)), and conductivity of the epoxy nanocomposite was studied. This evaluation was conducted before and after applying the voltage at room temperature, The frequency range extends from 10−2–10−7 Hz using the Novo Control Alpha-A analyzer. Current–voltage characterization was performed through field electron microscopy. The samples were characterized by scanning electron microscopy–energy dispersive X-ray spectroscopy and Fourier Transform Infrared Spectroscopy. The unfilled epoxy exhibited structural degradation, resulting in the formation of holes when exposed to high voltages of up to six kilo volts, leading to a reduction in electrical properties. Nevertheless, the addition of nanoparticles shows a significant increase in the operational lifetime of the epoxy nanocomposite. The degree of increase in the lifetime of epoxy composite varied depending on several factors such as the type of NPs introduced and their respective sizes. The epoxy/Al2O3 nanocomposite comparing with epoxy/MgO and epoxy/SiO2 nanocomposite showed elevated resistance to direct current breakdown strength and maintaining its dielectric.},
+   author = {Ammar Alsoud and Samer I. Daradkeh and Saleh R. Al-Bashaish and Adel A. Shaheen and Ahmad M.D. Jaber and Adel M. Abuamr and Marwan S. Mousa and Vladimír Holcman},
+   doi = {10.3390/POLYM16070963},
+   issn = {20734360},
+   issue = {7},
+   journal = {Polymers},
+   keywords = {DC breakdown strength,electrical properties,epoxy nanocomposites,field electron microscopy,high voltage},
+   month = {4},
+   publisher = {Multidisciplinary Digital Publishing Institute (MDPI)},
+   title = {Electrical Characterization of Epoxy Nanocomposite under High DC Voltage},
+   volume = {16},
+   year = {2024}
+}
+@article{adnan2018,
+   abstract = {Epoxy nanocomposites, with inorganic oxide nanoparticles as filler, can exhibit novel property combinations, such as enhanced mechanical strength, higher thermal conductivity, increased dielectric breakdown strength, and reduced complex permittivity. Therefore, they have interesting applications in nanodielectrics, such as high‐voltage insulation materials or in microelectromechanical systems. The primary challenge in the processing of nanocomposites is achieving a homogeneous dispersion of the nanoparticles. The dispersion quality affects the interfaces between the organic and the inorganic components, which can determine the final properties of the nanocomposite. Here, the processing methods and the resulting dielectric, mechanical, and thermal properties of epoxy nanocomposites with inorganic oxide fillers are presented. Functionalization of the nanoparticle generally improves the dispersion of the particles in the polymer matrix. Different oxide fillers are observed to have similar effects on the properties of the nanocomposites. Epoxy‐based nanocomposites exhibit improved dielectric breakdown strength and lower complex permittivity with inorganic oxide nanoparticles at low filler contents, compared to conventional composites with micrometer‐sized particles. While there are some inconsistencies in the findings, which may be attributed to differences in the dispersion quality, an improved understanding of the nanoparticle–epoxy interfaces in nanocomposites will enable tailoring of the desired properties, opening new avenues for application.},
+   author = {Mohammed Mostafa Adnan and Erlend Grytli Tveten and Julia Glaum and Marit Helen Glomm Ese and Sverre Hvidsten and Wilhelm Glomm and Mari Ann Einarsrud},
+   doi = {10.1002/AELM.201800505},
+   issn = {2199160X},
+   issue = {2},
+   journal = {Advanced Electronic Materials},
+   keywords = {epoxy nanocomposites,high-voltage insulation,structure–property relations},
+   month = {2},
+   publisher = {Blackwell Publishing Ltd},
+   title = {Epoxy‐Based Nanocomposites for High‐Voltage Insulation: A Review},
+   volume = {5},
+   year = {2019}
+}
+@article{han2022,
+   abstract = {Silicon carbide (SiC) is widely used to improve the non-linear conductivity of non-linear resistive field grading composite. In this paper, the SiC nanoparticles are modified into core-shell nanoparticles with silica (SiO2) coating on the surface and are characterised by transmission electron microscopy and X-ray diffraction, respectively. The 7 wt% SiC@SiO2/epoxy nanocomposite is then prepared, and the pure epoxy and 7 wt% SiC/epoxy nanocomposite are prepared as a contrast. The relative permittivity, thermally stimulated current, conductivity and breakdown strength are studied, respectively. The presence of SiO2 shell around SiC nanoparticles has a great effect on the relative permittivity and trap distribution. The epoxy nanocomposites show non-linear conductivity characteristics, compared with pure epoxy. The 7 wt% SiC@SiO2/epoxy nanocomposite has higher switching electric field and breakdown strength than the 7 wt% SiC/epoxy nanocomposite, which is helpful for the application of non-linear resistive field grading composite in higher-voltage equipment or components.},
+   author = {Yongsen Han and Zi Wang and Jian Sun and Zhonghua Li},
+   doi = {10.1049/HVE2.12247},
+   issn = {2397-7264},
+   issue = {3},
+   journal = {High Voltage},
+   month = {6},
+   pages = {583-589},
+   publisher = {John Wiley \& Sons, Ltd},
+   title = {Enhanced switching electric field and breakdown strength of epoxy composites with core-shell silicon carbide nanoparticles},
+   volume = {8},
+   year = {2023}
+}
+@article{zafar2020,
+   abstract = {High permittivity materials are currently in use for mitigation of electrical stress in high-voltage apparatus and energy storage systems. In this work, epoxy-based high permittivity nanocomposites with Barium titanate (BaTiO3) nanofillers are considered, for the purpose of stress mitigation. Uniform dispersion of the fillers in the polymer up to 10% by volume is achieved. Apart from the use of as-received fillers, the effect of using surface-functionalised nanoparticles (with 3-glycidoxypropyltrimethoxy-silane) before use is also investigated. The nanocomposite is characterised in terms of its complex permittivity, DC conductivity, short-term AC breakdown strength and space charge accumulation, to gauge its suitability for use in high-voltage insulation. Complex permittivity is measured using broadband dielectric spectroscopy over a broad frequency range of 1 mHz to 1 MHz. DC conductivity is studied from polarisation–depolarisation current measurements. Short-term AC breakdown strength tests are performed at power frequency (50 Hz). Space charge density along the sample thickness is obtained using pulsed electro-acoustic technique. A computational case-study is presented to show the feasibility of using the high permittivity nanocomposite for electric stress control in high-voltage equipment (viz., at mounting flanges of 69 kV bushings).},
+   author = {Romana Zafar and Nandini Gupta},
+   doi = {10.1049/IET-NDE.2019.0037},
+   issn = {25143255},
+   issue = {2},
+   journal = {IET Nanodielectrics},
+   month = {6},
+   pages = {53-61},
+   publisher = {Institution of Engineering and Technology},
+   title = {Dielectric characterisation of epoxy nanocomposite with barium titanate fillers},
+   volume = {3},
+   year = {2020}
+}
+@article{ali2014,
+   abstract = {null},
+   author = {Hassan Ali and S. Karim and M. A. Rafiq and K. Maaz and Atta Ur Rahman and A. Nisar and M. Ahmad},
+   doi = {10.1016/J.JALLCOM.2014.05.163},
+   issn = {09258388},
+   journal = {Journal of Alloys and Compounds},
+   keywords = {Bipolaron,Conduction mechanism,Coprecipitation},
+   month = {11},
+   pages = {64-68},
+   publisher = {Elsevier Ltd},
+   title = {Electrical conduction mechanism in ZnS nanoparticles},
+   volume = {612},
+   year = {2014}
+}
+@article{haghgoo2020,
+   abstract = {null},
+   author = {Mojtaba Haghgoo and Reza Ansari and Mohammad Kazem Hassanzadeh-Aghdam},
+   doi = {10.1016/J.IJENGSCI.2020.103392},
+   issn = {00207225},
+   journal = {International Journal of Engineering Science},
+   keywords = {Electrical conductivity,Multi-scale filler,Nanocomposite,Percolation,Resistance network},
+   month = {12},
+   publisher = {Elsevier Ltd},
+   title = {The effect of nanoparticle conglomeration on the overall conductivity of nanocomposites},
+   volume = {157},
+   year = {2020}
+}
+@article{song2017,
+   abstract = {Polymer/nanoparticle (NP) composite films have attracted great attention due to their potential applications in electrical bistable devices. The bistable mechanism is usually attributed to electron trapping and detrapping between the NP trap center and the polymer matrix. However, the exact conduction switching mechanism is still in controversy and even in the same polymer/NP system based devices the switch-on mechanism has been explained by two different models: either Fowler–Nordheim (FN) tunneling or trapped charge-limit-current (TCLC). Therefore, the study on the conduction switching mechanism for polymer/NP composite electrical bistable devices is critically necessary. In this work, ZnO NPs embedded in poly (ethylene oxide) (PEO) were first applied in electrical bistable devices using a solution process and the effect of the nanoparticle surface defects on the conduction switching mechanism is studied. The electrical bistability is observed from the device with the structure ITO/PEO : ZnO-NPs/Al and the conduction switch-on process is dependent on the existence of ZnO surface defects. The effect of the nanoparticle surface defects was investigated by current–voltage, Scanning Electron Microscopy (SEM), and photoluminescence measurements. Besides effectively separating nanoparticles, the surface capping can passivate the surface defects and affect the electrical hysteresis. The switch-on mechanism for the devices based on the NPs with surface detects can be modeled by TCLC while the one based on the NPs with the complete surface defect passivation can be explained by FN tunneling. The results demonstrate that the FN tunneling induced conduction switch-on process is more desirable in electrical bistable devices due to the better device performances.},
+   author = {Jiaping Song and Huizhen Han and Bo Peng and Yufeng Hu and Qiuhong Cui and Zhidong Lou and Yanbing Hou and Feng Teng},
+   doi = {10.1039/C7RA11879A},
+   issn = {20462069},
+   issue = {85},
+   journal = {RSC Advances},
+   pages = {54128-54135},
+   publisher = {Royal Society of Chemistry},
+   title = {Role of nanoparticle surface defects in the conduction mechanism of polymer–nanoparticle electrical bistable devices},
+   volume = {7},
+   year = {2017}
+}
+@article{singhc2016,
+   abstract = {The Static Current Density–Electric Field characteristics of Sr(MnTi)xFe(12-2x)O19 ferrite compositions (x = 0.5, 1.0, 1.5, and 2.0) have been investigated from 4.15 to 36.30 kV/m at room temperature. Ohmic and nonohmic regions are observed at low and high field regimes. The various models, governing nonlinear conduction, are discussed qualitatively in terms of Space charge limited current (SCLC), Ionic hopping, Poole–Frenkel, Schottky–Richardson, and Fowler–Nordheim mechanisms. The results depict Child-Langmuir type SCLC in the investigated compositions.},
+   author = {Charanjeet Singh and Sukhleen Bindra Narang and Maciej Jaroszewski and Vikas Bhikan and Pawandeep Kaur},
+   doi = {10.1111/JACE.14390;CTYPE:STRING:JOURNAL},
+   issn = {15512916},
+   issue = {11},
+   journal = {Journal of the American Ceramic Society},
+   keywords = {conduction mechanisms,current–voltage characteristics,ferrites},
+   month = {11},
+   pages = {3639-3644},
+   publisher = {Blackwell Publishing Inc.},
+   title = {Schottky–Richardson, Poole–Frenkel, and Space Charge Limited Current Mechanisms in M-Type Sr(MnTi)xFe(12-2x)O19 Ferrite},
+   volume = {99},
+   year = {2016}
+}
+@article{ieda1971,
+   abstract = {The extended Poole-Frenkel model presented here includes the variation of the barrier height with electric field in directions both opposite and forward to the electric force on an electron. The equation for the voltage-current characteristics based on this model gives not only the usual Poole-Frenkel equation at extremely high electric fields but also Ohm's law at low fields. Several published experimental data are in good agreement with this equation. © 1971 The American Institute of Physics.},
+   author = {Masayuki Ieda and Goro Sawa and Sousuke Kato},
+   doi = {10.1063/1.1659678},
+   issn = {0021-8979},
+   issue = {10},
+   journal = {Journal of Applied Physics},
+   month = {9},
+   pages = {3737-3740},
+   publisher = {AIP Publishing},
+   title = {A Consideration of Poole‐Frenkel Effect on Electric Conduction in Insulators},
+   volume = {42},
+   year = {1971}
+}
+@article{emtage1966,
+   author = {P. R. Emtage and J. J. O'Dwyer},
+   doi = {10.1103/PhysRevLett.16.356},
+   issn = {00319007},
+   issue = {9},
+   journal = {Physical Review Letters},
+   month = {2},
+   pages = {356},
+   publisher = {American Physical Society},
+   title = {Richardson-Schottky Effect in Insulators},
+   volume = {16},
+   year = {1966}
+}
+@article{murgatroyd1970,
+   abstract = {The theory of space-charge-limited current controlled by a single set of shallow traps is extended to allow for the reduction of the effective trap depth caused by high electric fields. This reduction, the Frenkel effect, may become appreciable in fields of a few kilovolts per centimetre. A current-voltage characteristic is given which, though following the Mott-Gurney Law at low fields, predicts much greater currents than given by this law at high fields.},
+   author = {P N Murgatroyd and H H Wills},
+   doi = {10.1088/0022-3727/3/2/308},
+   issn = {0022-3727},
+   issue = {2},
+   journal = {Journal of Physics D: Applied Physics},
+   month = {2},
+   pages = {151},
+   publisher = {IOP Publishing},
+   title = {Theory of space-charge-limited current enhanced by Frenkel effect},
+   volume = {3},
+   year = {1970}
+}
+@article{nazrin2024,
+   abstract = {Throughout the history of power systems, power cables have been used to securely and efficiently distribute electrical energy to the destined locations. Cross-linked polyethylene (XLPE), a commonly used insulator in high-voltage cables, have several desirable properties, such as low dielectric loss, high dielectric constant, high thermal conductivity, enhanced thermal stability, and superior resistance against electrical stress. However, further improvements of XLPE's performance are needed. The incorporation of large specific surface area nanoparticles, such as boron nitride nanosheets and graphene oxide, exhibited a great potential in enhancing XLPE's properties. These nanoparticles create numerous trapping sites, even at small loading levels, due to their large interfacial regions. In addition, voltage stabilisers with polar groups can scavenge high-energy electrons generated by local electric fields, thereby inhibiting the electrical tree growth. Another important aspect of enhancing XLPE's dielectric performance is the inclusion of antioxidants with phenolic groups. These antioxidants react with peroxyl radicals, mitigating their harmful effects. This review summarises the effects of nanoparticles, voltage stabilisers, antioxidants, and polymer amalgamation on dielectric performance of XLPE as an insulation material. The major challenges in dielectric insulation such as breakdown voltage strength, electrical tree growth, structural defect, space charge accumulation, and thermal aging are addressed.},
+   author = {A. Nazrin and T. M. Kuan and Diaa Eldin A. Mansour and Rizwan A. Farade and A. Mohd Ariffin and M. S.Abd Rahman and Noor Izzri Bin Abdul Wahab},
+   doi = {10.1016/J.HELIYON.2024.E34737},
+   issn = {2405-8440},
+   issue = {15},
+   journal = {Heliyon},
+   keywords = {Antioxidant,Cross-linked polyethylene,Nanocomposites,Power cables,Voltage stabilisers},
+   month = {8},
+   pages = {e34737},
+   publisher = {Elsevier},
+   title = {Innovative approaches for augmenting dielectric properties in cross-linked polyethylene (XLPE): A review},
+   volume = {10},
+   year = {2024}
+}
+@article{mahtabani2020,
+   abstract = {The effect of filler surface functionalization with 3-aminopropyltriethoxysilane (APTES) on the charge trapping and transport was studied in polypropylene (PP)/(ethylene-octene) copolymer (EOC)/silica nanodielectrics. Different reaction conditions were utilized for silica functionalization to alter the deposited layer morphology. This approach made it possible to engineer the filler-polymer interface to achieve optimized dielectric properties for the nanocomposites. The successful chemical modification of the silica surface was confirmed via thermogravimetric analysis (TGA), Fourier-transform infrared spectroscopy (FTIR), and X-ray photoelectron spectroscopy (XPS). Subsequently, the effect of the engineered filler-polymer interface on the nanocomposites’ crystallinity was analyzed with differential scanning calorimetry (DSC). Scanning electron microscopy (SEM) was utilized to observe the morphology of the nanocomposite as well as the silica dispersion. Finally, the effect of the silica functionalization on the dielectric properties of PP/EOC/silica nanocomposites was tested via thermally stimulated depolarization current (TSDC) and broadband dielectric spectroscopy (BDS). The results suggested that the presence of the amine functionality on the silica reduces interfacial losses in nanocomposites, and hinders further injection of space charge by introducing deep trap states at the filler-polymer interface. Under certain conditions, APTES can form an “island-like” morphology on the silica surface. These islands can facilitate nucleation, inducing transcrystallization at the filler-polymer interface. The island-like structures present on the silica would further contribute to the induction of deep traps at the filler-polymer interface resulting in the reduction of space charge injection.},
+   author = {Amirhossein Mahtabani and Ilkka Rytöluoto and Rafal Anyszka and Xiaozhen He and Eetta Saarimäki and Kari Lahti and Mika Paajanen and Wilma Dierkes and Anke Blume},
+   doi = {10.1021/ACSAPM.0C00349/SUPPL_FILE/AP0C00349_SI_001.PDF},
+   issn = {26376105},
+   issue = {8},
+   journal = {ACS Applied Polymer Materials},
+   keywords = {HVDC,PP-based nanodielectrics,TSDC,dielectric properties,silica surface modification,space charge},
+   month = {8},
+   pages = {3148-3160},
+   publisher = {American Chemical Society},
+   title = {On the Silica Surface Modification and Its Effect on Charge Trapping and Transport in PP-Based Dielectric Nanocomposites},
+   volume = {2},
+   year = {2020}
+}
+@article{bhutta2021,
+   abstract = {The steady-state electrical conduction current for single and multilayer polyimide (PI) nanocomposite films was observed at the low and high electric field for different temperatures. Experimental data were fitted to conduction models to investigate the dominant conduction mechanism in these films. In most films, space charge limited current (SCLC) and Poole–Frenkel current displayed dominant conduction. At a high electric field, the ohmic conduction was replaced by current–voltage dependency. Higher conduction current was observed for nanocomposite films at a lower temperature, but it declined at a higher temperature. PI nanocomposite multilayer films showed a huge reduction in the conduction current at higher electric fields and temperatures. The conclusions derived in this study would provide the empirical basis and early breakdown phenomenon explanation when performing dielectric strength and partial discharge measurements of PI-based nanocomposite insulation systems of electric motors.},
+   author = {Muhammad Shoaib Bhutta and Shakeel Akram and Pengfei Meng and Jerome Castellon and Serge Agnel and Hui Li and Yecai Guo and Ghulam Rasool and Shahid Hussain and Muhammad Tariq Nazir},
+   doi = {10.3390/POLYM13040640},
+   issn = {2073-4360},
+   issue = {4},
+   journal = {Polymers 2021, Vol. 13, Page 640},
+   keywords = {Frenkel,Poole,conduction current,multilayer insulation,polymer nanocomposites,space charge limited current (SCLC)},
+   month = {2},
+   pages = {640},
+   publisher = {Multidisciplinary Digital Publishing Institute},
+   title = {Steady-State Conduction Current Performance for Multilayer Polyimide/SiO2 Films},
+   volume = {13},
+   year = {2021}
+}
+@article{zhang2023,
+   abstract = {In the design and manufacturing of epoxy resin insulation components, complex structures can be achieved through multiple pours, thereby forming the structure of interface of laminated epoxy resin. This type of interface structure is often considered a weak link in performance which can easily accumulate charges and cause electric field distortion. However, research on the interlayer interface of epoxy resin has received little attention. In this study, epoxy samples with and without interlayer interfaces were prepared, and the space charge accumulation characteristics and trap characteristics of the samples were analyzed via pulsed electro-acoustic (PEA) and thermally stimulated depolarization current (TSDC) methods. The experimental results indicate that the Maxwell–Wagner interface polarization model cannot fully explain the charge accumulation at the interface. Due to the influence of the secondary curing, the functional groups in the post-curing epoxy resin can move and react with the partially reacted functional groups in the prefabricated epoxy resin layer, resulting in a weak cross-linking network at the interface. With the increase in temperature, the molecular chain segments in the weak cross-linked region of the interface become more active and introduce deep traps at the interface, thereby exacerbating the accumulation of interface charges. In addition, due to the influence of interface polarization and weak cross-linking, the ability of the interface charges to cause field strength distortions decreases with the increase in applied field strength. This research study can provide a theoretical reference for the interfacial space charge transport characteristics of epoxy-cured cross-linked layers and provide ideas for regulating interfacial cross-linking to suppress interfacial charge accumulation.},
+   author = {Yifan Zhang and Bing Luo and Mingli Fu and Lei Jia and Chi Chen and Gang Zhou and Chuang Wang},
+   doi = {10.3390/MOLECULES28145537},
+   issn = {1420-3049},
+   issue = {14},
+   journal = {Molecules 2023, Vol. 28, Page 5537},
+   keywords = {TSDC,epoxy resin,interlayer interface,space charge},
+   month = {7},
+   pages = {5537},
+   pmid = {37513408},
+   publisher = {Multidisciplinary Digital Publishing Institute},
+   title = {Space Charge Characteristics at the Interface of Laminated Epoxy Resin},
+   volume = {28},
+   year = {2023}
+}
+@article{schofield2013,
+   abstract = {Individual atoms and ions are now routinely manipulated using scanning tunnelling microscopes or electromagnetic traps for the creation and control of artificial quantum states. For applications such as quantum information processing, the ability to introduce multiple atomic-scale defects deterministically in a semiconductor is highly desirable. Here we use a scanning tunnelling microscope to fabricate interacting chains of dangling bond defects on the hydrogen-passivated silicon (001) surface. We image both the ground-state and the excited-state probability distributions of the resulting artificial molecular orbitals, using the scanning tunnelling microscope tip bias and tip-sample separation as gates to control which states contribute to the image. Our results demonstrate that atomically precise quantum states can be fabricated on silicon, and suggest a general model of quantum-state fabrication using other chemically passivated semiconductor surfaces where single-atom depassivation can be achieved using scanning tunnelling microscopy. © 2013 Macmillan Publishers Limited. All rights reserved.},
+   author = {S. R. Schofield and P. Studer and C. F. Hirjibehedin and N. J. Curson and G. Aeppli and D. R. Bowler},
+   doi = {10.1038/NCOMMS2679;SUBJMETA=1000,119,483,639,766,925,930;KWRD=QUANTUM+PHYSICS,SEMICONDUCTORS,TECHNIQUES+AND+INSTRUMENTATION},
+   issn = {20411723},
+   issue = {1},
+   journal = {Nature Communications},
+   keywords = {Quantum physics,Semiconductors,Techniques and instrumentation},
+   month = {4},
+   pages = {1-7},
+   publisher = {Nature Publishing Group},
+   title = {Quantum engineering at the silicon surface using dangling bonds},
+   volume = {4},
+   year = {2013}
+}
+@article{zhuravlev2000,
+   abstract = {A review article is presented of the research results obtained by the author on the properties of amorphous silica surface. It has been shown that in any description of the surface silica the hydroxylation of the surface is of critical importance. An analysis was made of the processes of dehydration (the removal of physically adsorbed water), dehydroxylation (the removal of silanol groups from the silica surface), and rehydroxylation (the restoration of the hydroxyl covering). For each of these processes a probable mechanism is suggested. The results of experimental and theoretical studies permitted to construct the original model (Zhuravlev model-1 and model-2) for describing the surface chemistry of amorphous silica. The main advantage of this physico-chemical model lies in the possibility to determine the concentration and the distribution of different types of silanol and siloxane groups and to characterize the energetic heterogeneity of the silica surface as a function of the pretreatment temperature of SiO2 samples. The model makes it possible to determine the kind of the chemisorption of water (rapid, weakly activated or slow, strongly activated) under the restoration of the hydroxyl covering and also to assess of OH groups inside the SiO2 skeleton. The magnitude of the silanol number, that is, the number of OH groups per unit surface area, αOH, when the surface is hydroxylated to the maximum degree, is considered to be a physico-chemical constant. This constant has a numerical value: αOH,AVER = 4.6 (least-squares method) and αOH,AVER, = 4.9 OH nm-2 (arithmetical mean) and is known in literature as the Kiselev-Zhuravlev constant. It has been established that adsorption and other surface properties per unit surface area of silica are identical (except for very fine pores). On the basis of data published in the literature, this model has been found to be useful in solving various applied and theoretical problems in the field of adsorption, catalysis, chromatography, chemical modification, etc. It has been shown that the Brunauer-Emmett-Teller (BET) method is the correct method and gives the opportunity to measure the real physical magnitude of the specific surface area, Skr (by using low temperature adsorption of krypton), for silicas and other oxide dispersed solids.},
+   author = {L. T. Zhuravlev},
+   doi = {10.1016/S0927-7757(00)00556-2},
+   issn = {0927-7757},
+   issue = {1-3},
+   journal = {Colloids and Surfaces A: Physicochemical and Engineering Aspects},
+   keywords = {Amorphous silica,BET method,Internal silanols,Physico-chemical constant,Physico-chemical model,Silanol and siloxane groups,Surface characterization},
+   month = {11},
+   pages = {1-38},
+   publisher = {Elsevier},
+   title = {The surface chemistry of amorphous silica. Zhuravlev model},
+   volume = {173},
+   year = {2000}
+}
+@article{strand2024,
+   abstract = {Understanding defects in amorphous oxide films and heterostructures is vital to improving performance of microelectronic devices, thin-film transistors, and electrocatalysis. However, to what extent the structure and properties of point defects in amorphous solids are similar to those in the crystalline phase are still debated. The validity of this analogy and the experimental and theoretical evidence of the effects of oxygen deficiency in amorphous oxide films are critically discussed. The authors start with the meaning and significance of defect models, such as “oxygen vacancy” in crystalline oxides, and then introduce experimental and computational methods used to study intrinsic defects in amorphous oxides and discuss their limitations and challenges. To test the validity of existing defect models, ab initio molecular dynamics is used with a non-local density functional to model the structure and electronic properties of oxygen-deficient amorphous alumina. Unlike some previous studies, the formation of deep defect states in the bandgap caused by the oxygen deficiency is found. Apart from atomistic structures analogous to crystal vacancies, the formation of more stable defect states characterized by the bond formation between under-coordinated Al ions is shown. The limitations of such defect models and how they may be overcome in simulations are discussed.},
+   author = {Jack Strand and Alexander L. Shluger},
+   doi = {10.1002/ADVS.202306243},
+   issn = {2198-3844},
+   issue = {8},
+   journal = {Advanced Science},
+   keywords = {amorphous oxide,computer modeling,defects},
+   month = {2},
+   pages = {2306243},
+   pmid = {38148443},
+   publisher = {John Wiley \& Sons, Ltd},
+   title = {On the Structure of Oxygen Deficient Amorphous Oxide Films},
+   volume = {11},
+   year = {2024}
+}
+@article{Koseki2021,
+   abstract = {We have developed a polymer electrolyte membrane (PEM) material using polymer-coated silica nanoparticles (NPs) by the reversible addition-fragmentation chain-transfer polymerization with particles (RAFT PwP) method. In this paper, we controlled the number density of surface silanol groups on the silica NPs that not only maintain the structure of the surface adsorbed polymers by RAFT PwP but also form fast proton-conducting interface to study the silanol density effect on proton conductivity. The number of surface silanol groups was successfully increased by NaOH surface treatment and decreased by heat treatment. Then, we clarified that silanol-rich silica NPs with a polyacrylic acid and polystyrene block copolymer (PAA-b-PS) applied by RAFT PwP exhibit larger proton conductivity. This result implies that hydrophilicity of the filler is one of the important factors in the design of filler-functionalized PEM with high proton conductivity.},
+   author = {Kazuki Koseki and Toshihiko Arita and Keisuke Tabata and Tomohiro Nohara and Ryota Sato and Shusaku Nagano and Akito Masuhara},
+   doi = {10.1021/ACSSUSCHEMENG.1C01922/ASSET/IMAGES/LARGE/SC1C01922_0007.JPEG},
+   issn = {21680485},
+   issue = {30},
+   journal = {ACS Sustainable Chemistry and Engineering},
+   keywords = {RAFT polymerization,polymer electrolyte fuel cell,proton conductivity,silica nanoparticle,surface silanol group},
+   month = {8},
+   pages = {10093-10099},
+   publisher = {American Chemical Society},
+   title = {Effect of Surface Silanol Density on the Proton Conductivity of Polymer-Surface-Functionalized Silica Nanoparticles},
+   volume = {9},
+   year = {2021}
+}
+@article{macdonald1997,
+   abstract = {Given a fitting model, such as the Kohlrausch-Williams-Watts (KWW)/stretched-exponential response, three plausible approaches to fitting small-signal frequency or time-response data are described and compared. Fitting can be carried out with either of two conductive-system formalisms or with a dielectric-system one. Methods are discussed and illustrated for deciding which of the three approaches is most pertinent for a given data set. Limiting low- and high-frequency log-log slopes for each of the four immittance levels are presented for several common models; cutoff effects are considered; and an anomaly in the approach to a single-relaxation-time Debye response for one of the conductive-system approaches is identified and explained. It is found that the temporal response function for the most appropriate conductive-system dispersion (CSD) approach, designated the CSD1, one long used in approximate form for frequency-response data analysis, does not lead to stretched-exponential transient behavior when a KWW response model is considered. Frequency-domain fitting methods and approaches are illustrated and discriminated using 321 and 380 K Na2O-3SiO2 data sets. The CSD1 approach using a KWW model is found to be most appropriate for fitting these data exceedingly closely with a complex nonlinear least-squares procedure available in the free computer program LEVM. Detailed examination and simulation of the approximate, long-used CSD1 modulus fitting formalism shows the unfortunate results of its failure to include separately the effects of the always present high-frequency-limiting dielectric constant, ∈D∞. The stretched-exponential exponent, β, associated with this fitting approach has always been misidentified in the past, and even after its reinterpretation, the result is likely to be sufficiently approximate that most physical conclusions derived from such fitting will need reevaluation. © 1997 American Institute of Physics.},
+   author = {J. Ross Macdonald},
+   doi = {10.1063/1.365704},
+   issn = {0021-8979},
+   issue = {8},
+   journal = {Journal of Applied Physics},
+   month = {10},
+   pages = {3962-3971},
+   publisher = {AIP Publishing},
+   title = {Limiting electrical response of conductive and dielectric systems, stretched-exponential behavior, and discrimination between fitting models},
+   volume = {82},
+   year = {1997}
+}
+@article{naveen2020,
+   abstract = {Epoxy titania nanocomposites were prepared under optimum process conditions through shear mixing of titania nanoparticles in to epoxy resin, for its potential application as insulant in nuclear power plants and space applications. The complex intrinsic nature of properties, its characteristic variation due to ageing of nanocomposite insulating material upon its continuous exposure to gamma irradiation, and their charge trap and space charge characteristics are explored. Surface potential variation studies were carried out under DC voltage. In the present study, the charge trap performance was assessed under switching impulse voltage. It is observed that surface potential decay and shallow trap formation are high with gamma irradiated specimen. In addition, the potential decay is high under switching impulse voltage compared to DC voltage. Also, the trap depth formed is less under switching impulse voltage compared to DC voltage and it is high under negative DC voltage. The space charge analysis through Pulsed electro acoustic (PEA) studies has shown increase in accumulation of space charge and enhancement of electric field with increase in dosage of gamma-irradiation. Polarity reversal tests have revealed that the electric field enhancement is high before reversal of polarity, irrespective of level of gamma irradiation dosage. The direct correlation between characteristic variation in trap depth values with the gamma irradiated specimen and its contact angle was observed.},
+   author = {J. Naveen and R. Sarathi and T. Imai},
+   doi = {10.1088/2632-959X/AB9D6A},
+   issn = {2632-959X},
+   issue = {1},
+   journal = {Nano Express},
+   keywords = {Charge trap,Gamma irradiation,Nano composites,Space charge,Surface charge},
+   month = {6},
+   pages = {010061},
+   publisher = {IOP Publishing},
+   title = {Understanding the impact of gamma irradiation of epoxy titania nanocomposites on surface and bulk charge characteristics},
+   volume = {1},
+   year = {2020}
+}
+@article{yu2018,
+   abstract = {Surface flashover properties should meet stringent requirements for the use in electrical equipment under high voltage DC environments. With the aim of enhancing surface flashover properties and understanding the mechanisms involved at ambient conditions, epoxy nanocomposites with different weight proportions of nano-TiO2 were prepared. A silane coupling agent was selected to functionalize the TiO2, the effect of which on nanoparticles dispersion and distribution was perused through scanning electron microscopy and infrared spectroscopy. DC surface flashover measurements in five normally used ambient conditions (N2, air, CO2, SF6 and vacuum) were conducted and results were analyzed relating to loading content, gas parameters, surface trap parameters as well as electrical conductivity of nanocomposites. Outcomes indicate that with low content of nanoparticles, the density of deep traps was increased, showing a positive effect on inhibiting surface flashover. When the nanoparticle content is higher than 1 wt%, the overlapped transitional region reduced the energy level of traps, resulting in a poor display of surface flashover voltages. It was found that the nanoparticle content had a greater influence on surface flashover in vacuum. Electron negativity, ionization coefficient and mean free path of gases were taken into account to explain why surface flashover in SF6 appeared to be the highest, whereas in N2, it was the lowest. At last, effects of gas-solid interactions on surface flashover combining surface-trap characteristics, secondary electron-emission contributions and gas molecule impact-ionization characteristics were analyzed.},
+   author = {Shihu Yu and Shengtao Li and Shihang Wang and Yin Huang and M. Tariq Nazir and B. T. Phung},
+   doi = {10.1109/TDEI.2018.007165},
+   issn = {15584135},
+   issue = {4},
+   journal = {IEEE Transactions on Dielectrics and Electrical Insulation},
+   keywords = {electrical conductivity,epoxy insulation,gas parameters,polymer nanocomposite,surface flashover,trap parameters},
+   month = {8},
+   pages = {1567-1576},
+   publisher = {Institute of Electrical and Electronics Engineers Inc.},
+   title = {Surface flashover properties of epoxy based nanocomposites containing functionalized nano-TiO2},
+   volume = {25},
+   year = {2018}
+}
+
+  </script>
+
+  <!-- Core + plugins explicitly loaded -->
+  <script src="https://cdn.jsdelivr.net/npm/citation-js@0.6.9"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@citation-js/plugin-bibtex@0.6.9"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@citation-js/plugin-csl@0.6.9"></script>
+
+  <script>
+    const el = (sel) => document.querySelector(sel);
+    const esc = (s) => (s || '').toString()
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+
+    function cleanDoi(raw) {
+      if (!raw) return null;
+      const s = String(raw).trim();
+      const m = s.match(/10\.\d{4,9}\/[A-Z0-9._;()/:+-]+/i);
+      if (!m) return null;
+      let doi = m[0];
+      doi = doi.replace(/;.*$/, '');
+      doi = doi.replace(/\/(SUPPL?_?FILE|FIGURES?)\/.*/i, '');
+      return doi.toLowerCase();
+    }
+
+    function year(e) {
+      return parseInt(e.issued && e.issued['date-parts'] && e.issued['date-parts'][0] && e.issued['date-parts'][0][0]) || 0;
+    }
+    function str(x) { return (x || '').toString(); }
+    function authorStr(e) {
+      const a = (e.author || []).map(p => [p.family, p.given].filter(Boolean).join(', ')).join(' ; ');
+      return a || 'zzzz';
+    }
+
+    const byYearDesc = (a, b) => (year(b) - year(a)) || str(a.title).localeCompare(str(b.title) || '');
+    const byYearAsc  = (a, b) => (year(a) - year(b)) || str(a.title).localeCompare(str(b.title) || '');
+    const byAuthor   = (a, b) => authorStr(a).localeCompare(authorStr(b)) || byYearDesc(a,b);
+    const byTitle    = (a, b) => str(a.title).localeCompare(str(b.title)) || byYearDesc(a,b);
+
+    function formatOne(entry, style) {
+      const Cite = window.Cite;
+      const html = new Cite(entry).format('bibliography', {
+        format: 'html',
+        template: style,
+        lang: 'en-US'
+      });
+      const bib = new Cite(entry).format('bibtex');
+      return {html, bib};
+    }
+
+    function fallbackParse(raw) {
+      // Very light BibTeX splitter to show entries when Citation.js fails.
+      const blocks = raw.split(/\n@/).map((b, i) => (i === 0 ? b : '@' + b)).filter(b => /@\w+\s*\{/i.test(b));
+      return blocks.map(txt => {
+        const typeKey = txt.match(/@(\w+)\s*\{\s*([^,]+),/i) || [];
+        const type = typeKey[1] || 'entry';
+        const key  = typeKey[2] || '';
+        function field(name) {
+          const re = new RegExp(name + '\\s*=\\s*[{\"]([\\s\\S]*?)[}\"]\\s*,', 'i');
+          const m = txt.match(re);
+          return m ? m[1].trim() : '';
+        }
+        const title = field('title');
+        const author = field('author');
+        const doi = cleanDoi(field('doi'));
+        const url = field('url');
+        const year = (field('year').match(/\d{4}/) || [''])[0];
+        return { type, key, title, author, doi, url, year, _raw: txt };
+      });
+    }
+
+    function renderFallback(items) {
+      const list = el('#refs');
+      const q = el('#q').value.trim().toLowerCase();
+      list.innerHTML = '';
+      items = items.filter(e => (e.title + ' ' + e.author + ' ' + e.doi + ' ' + e.url + ' ' + e.year).toLowerCase().includes(q));
+      items.sort((a,b) => (parseInt(b.year||0) - parseInt(a.year||0)) || (a.title||'').localeCompare(b.title||''));
+      items.forEach(e => {
+        const li = document.createElement('li');
+        li.className = 'ref';
+        const title = e.title || e.key || '(untitled)';
+        const auth = e.author || '';
+        li.innerHTML = `
+          <div class="csl-entry"><strong>${title}</strong>${auth ? ' — ' + esc(auth) : ''}</div>
+          <div class="row">
+            <span class="badge">${e.year || ''}</span>
+            <div class="spacer"></div>
+            ${e.doi ? `<a href="https://doi.org/${e.doi}" target="_blank" rel="noopener">DOI</a>` : ''}
+            ${e.doi && e.url ? '&nbsp;·&nbsp;' : ''}
+            ${e.url ? `<a href="${e.url}" target="_blank" rel="noopener">Link</a>` : ''}
+          </div>
+          <details><summary>Show BibTeX</summary><pre>${esc(e._raw)}</pre></details>
+        `;
+        list.appendChild(li);
+      });
+      el('#count').textContent = `${items.length} item${items.length===1?'':'s'}`;
+    }
+
+    let all = [];
+    function parseAndRender() {
+      const raw = el('#bibtex-data').textContent;
+      try {
+        const Cite = window.Cite;
+        all = new Cite(raw).get();
+      } catch(e) {
+        all = [];
+      }
+      const style = el('#style').value;
+      const order = el('#sort').value;
+      const q     = el('#q').value.trim().toLowerCase();
+
+      if (all && all.length) {
+        // Normal path using Citation.js
+        let items = all.slice();
+        if (q) {
+          items = items.filter(e => {
+            const fields = [
+              e.title,
+              (e['container-title'] || e.publisher || ''),
+              (e.DOI || ''),
+              (e.URL || ''),
+              (e.author || []).map(p => p.family + ' ' + (p.given || '')).join(' '),
+              (e.issued && e.issued['date-parts'] && e.issued['date-parts'][0] && e.issued['date-parts'][0][0]) || ''
+            ].join(' ').toLowerCase();
+            return fields.includes(q);
+          });
+        }
+        if (order === 'year-desc') items.sort(byYearDesc);
+        else if (order === 'year-asc') items.sort(byYearAsc);
+        else if (order === 'author') items.sort(byAuthor);
+        else if (order === 'title') items.sort(byTitle);
+
+        const list = el('#refs'); list.innerHTML='';
+        items.forEach(e => {
+          const li = document.createElement('li');
+          li.className = 'ref';
+          const {html, bib} = formatOne(e, style);
+          const doi = cleanDoi(e.DOI);
+          const yearVal = (e.issued && e.issued['date-parts'] && e.issued['date-parts'][0] && e.issued['date-parts'][0][0]) || '';
+          const url = e.URL && /^https?:\/\//i.test(e.URL) ? e.URL : null;
+          li.innerHTML = `
+            <div class="csl-entry">${html}</div>
+            <div class="row">
+              <span class="badge">${yearVal}</span>
+              <div class="spacer"></div>
+              ${doi ? `<a href="https://doi.org/${doi}" target="_blank" rel="noopener">DOI</a>` : ''}
+              ${doi && url ? '&nbsp;·&nbsp;' : ''}
+              ${url ? `<a href="${url}" target="_blank" rel="noopener">Link</a>` : ''}
+            </div>
+            <details><summary>Show BibTeX</summary><pre>${esc(bib)}</pre></details>
+          `;
+          list.appendChild(li);
+        });
+        el('#count').textContent = `${items.length} item${items.length===1?'':'s'}`;
+      } else {
+        // Fallback plain rendering
+        renderFallback(fallbackParse(raw));
+      }
+    }
+
+    ['input','change'].forEach(evt => el('#q').addEventListener(evt, parseAndRender));
+    el('#style').addEventListener('change', parseAndRender);
+    el('#sort').addEventListener('change', parseAndRender);
+
+    // Try after plugins load
+    window.addEventListener('load', parseAndRender);
+  </script>
+</body>
+</html>
